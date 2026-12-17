@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torch-ojanvu"
+version = "0.1.0"
+description = "Quantum-accelerated PyTorch & HuggingFace mixed-precision model compression powered by Ojanvu Planck 2 room-temperature 512-variable all-to-all optical QUBO hardware."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [
+    { name = "Ojanvu Quantum Labs", email = "contact@ojanvu.com" }
+]
+requires-python = ">=3.9"
+keywords = [
+    "pytorch",
+    "quantization",
+    "mixed-precision",
+    "llm-compression",
+    "quantum-computing",
+    "qubo",
+    "ojanvu",
+    "planck-2",
+]
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://www.ojanvu.com"
+Repository = "https://github.com/ojanvuquantumlabs/torch-ojanvu"
+Cloud = "https://cloud.ojanvu.com"
+
+[tool.setuptools.packages.find]
+include = ["torch_ojanvu*"]
+
+[tool.setuptools.package-data]
+torch_ojanvu = ["csrc/*.cpp"]

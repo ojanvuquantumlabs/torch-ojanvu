@@ -1,0 +1,36 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B (168 Linear layers -> 336-var Dense QUBO)",
+  "fp32": {
+    "mb": 1884.59,
+    "fp16_equiv_mb": 942.29,
+    "ppl": 136.857
+  },
+  "uniform_2bit": {
+    "mb": 620.89,
+    "ppl": 1058516.193
+  },
+  "uniform_3bit": {
+    "mb": 663.55,
+    "ppl": 440.052
+  },
+  "uniform_4bit": {
+    "mb": 706.21,
+    "ppl": 207.608
+  },
+  "planck2_mpq": {
+    "mb": 684.345,
+    "saved_ckpt_mb": 684.57,
+    "ram_saved_vs_fp32_pct": 63.69,
+    "ram_saved_vs_fp16_pct": 27.37,
+    "avg_bits": 3.487,
+    "bit_distribution": {
+      "3": 86,
+      "4": 82
+    },
+    "ppl": 309.61,
+    "qpu_time_s": 4.575,
+    "receipts": [
+      "https://cloud.ojanvu.com/verify?job=oj_job_0f7b6688f9fa43a0"
+    ]
+  }
+}

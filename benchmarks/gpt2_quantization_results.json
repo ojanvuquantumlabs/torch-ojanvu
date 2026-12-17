@@ -1,0 +1,37 @@
+{
+  "model": "gpt2 (124M, 48 Transformer Linear/Conv1D layers -> 144-var Dense QUBO)",
+  "fp32": {
+    "mb": 474.7,
+    "ppl": 315.629
+  },
+  "uniform_2bit": {
+    "mb": 174.75,
+    "ram_saved_pct": 63.19,
+    "ppl": 3599.198
+  },
+  "uniform_3bit": {
+    "mb": 184.87,
+    "ram_saved_pct": 61.05,
+    "ppl": 403.908
+  },
+  "uniform_4bit": {
+    "mb": 195.0,
+    "ram_saved_pct": 58.92,
+    "ppl": 332.681
+  },
+  "planck2_mpq": {
+    "mb": 189.935,
+    "ram_saved_pct": 59.99,
+    "compression_ratio": 2.5,
+    "avg_bits": 3.5,
+    "bit_distribution": {
+      "3": 23,
+      "4": 25
+    },
+    "ppl": 355.264,
+    "qpu_time_s": 2.465,
+    "receipts": [
+      "https://cloud.ojanvu.com/verify?job=oj_job_ae876c84922a4cea"
+    ]
+  }
+}
